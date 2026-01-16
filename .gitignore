@@ -1,0 +1,32 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Large datasets / artifacts (not tracked)
+data/coco/
+data/**.jpg
+data/**.jpeg
+data/**.png
+
+output/
+pretrained/
+recognize-anything/
+
+*.cache/
+*.ckpt
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
