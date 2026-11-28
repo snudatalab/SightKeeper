@@ -1,8 +1,8 @@
-# LOGD: Logistic-Weighted Object-Guided Decoding for Mitigating Late-Stage Hallucination in Vision--Language Models
+# SightKeeper: Accurate Reduction of Late-Stage Object Hallucination in Large Vision-Language Models without Training
 
-This is a PyTorch implementation of **"LOGD: Mitigating Object Hallucination in Large Vision-Language Models via Image-Grounded Guidance"**.
+This is a PyTorch implementation of **"SightKeeper: Mitigating Object Hallucination in Large Vision-Language Models via Image-Grounded Guidance"**.
 
-![LOGD overview](images/overview.png)
+![SightKeeper overview](images/overview.png)
 
 ## Prerequisites
 
