@@ -8,13 +8,13 @@ from tqdm import tqdm
 from torch.utils.data import DataLoader
 from transformers import LogitsProcessorList
 
-from logd.utils.utils import get_chunk, get_answers_file_name, get_model_name_from_path
-from logd.utils.utils_dataset import COCOEvalDataset, custom_collate_fn
-from logd.utils.utils_model import load_model
+from sightkeeper.utils.utils import get_chunk, get_answers_file_name, get_model_name_from_path
+from sightkeeper.utils.utils_dataset import COCOEvalDataset, custom_collate_fn
+from sightkeeper.utils.utils_model import load_model
 
 
 def eval_model(args):
-    from logd.utils.utils_guidance_dynamic import DynamicGuidanceLogits as GuidanceLogits
+    from sightkeeper.utils.utils_guidance_dynamic import DynamicGuidanceLogits as GuidanceLogits
     print(f"[INFO] Using DynamicGuidanceLogits (dynamic_baseline_scaled)")
     
     print(f"\n{'='*60}")

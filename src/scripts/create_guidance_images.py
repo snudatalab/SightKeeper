@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Image preprocessing script for LOGD method.
+Image preprocessing script for SightKeeper method.
 Creates gradient-processed guidance images with partial background preservation.
 """
 
@@ -155,7 +155,7 @@ def apply_partial_background_preservation(orig_np, mask_uint8, method="gradient"
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Preprocess images for LOGD guidance")
+    parser = argparse.ArgumentParser(description="Preprocess images for SightKeeper guidance")
     parser.add_argument("--input-dir", type=str, required=True,
                        help="Input directory containing images")
     parser.add_argument("--output-dir", type=str, required=True,

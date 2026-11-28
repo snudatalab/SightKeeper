@@ -98,7 +98,7 @@ if [ "$USE_SAMPLING" = "true" ]; then
     SAMPLING_FLAG="--sampling"
 fi
 
-python ./logd/generate_${MODEL_NAME}.py \
+python ./sightkeeper/generate_${MODEL_NAME}.py \
     --question_path $QUESTION_PATH \
     --question_file $QUESTION_FILE \
     --answer_path $OUTPUT_DIR \

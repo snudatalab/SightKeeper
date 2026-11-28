@@ -40,15 +40,15 @@ OUTPUT_DIR=./output/${MODEL_NAME}/answers/answer_${TYPE}_${BENCHMARK}
 for QUESTION_FILE in "${QUESTION_FILE_ls[@]}"; do
     echo ""
     echo "========================================"
-    echo "🚀 LOGD METHOD EVALUATION"
+    echo "🚀 SightKeeper METHOD EVALUATION"
     echo "========================================"
     echo "  Model: $MODEL_VERSION"
     echo "  Seed: $SEED, Batch size: $BATCH_SIZE"
-    echo "  LOGD params: t0=$LOGISTIC_T0, k=$LOGISTIC_K, r=$MIX_R"
+    echo "  SightKeeper params: t0=$LOGISTIC_T0, k=$LOGISTIC_K, r=$MIX_R"
     echo "========================================"
     echo ""
     
-    python ./logd/generate_${MODEL_NAME}.py \
+    python ./sightkeeper/generate_${MODEL_NAME}.py \
         --question_path $QUESTION_PATH \
         --question_file $QUESTION_FILE \
         --answer_path $OUTPUT_DIR \

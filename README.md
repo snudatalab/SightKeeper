@@ -114,7 +114,7 @@ Default values used in `src/scripts/eval_llava2.sh`:
 - `MIX_R`: Initial guidance weight (default: **0.7**)
   - Higher r increases guidance influence
 
-Note: `src/SightKeeper/generate_llava2.py` has different defaults (T0=40, K=0.1, R=0.5) for standalone use.
+Note: `src/sightkeeper/generate_llava2.py` has different defaults (T0=40, K=0.1, R=0.5) for standalone use.
 
 ## Code Description
 
