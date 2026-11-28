@@ -26,7 +26,7 @@ pip install torch torchvision torchaudio --index-url https://download.pytorch.or
 # Install other dependencies
 pip install -r requirements.txt
 
-# Install LOGD package
+# Install SightKeeper package
 pip install -e .
 ```
 
@@ -62,9 +62,9 @@ Run pure LLaVA baseline without guidance:
 bash src/scripts/eval_baseline.sh
 ```
 
-### LOGD Method
+### SightKeeper Method
 
-Run LLaVA with LOGD guidance method:
+Run LLaVA with SightKeeper guidance method:
 
 ```bash
 bash src/scripts/eval_llava2.sh
@@ -81,23 +81,23 @@ LOGISTIC_T0=40 LOGISTIC_K=0.2 MIX_R=0.6 bash src/scripts/eval_llava2.sh
 ## Project Structure
 
 ```
-LOGD_/
+SightKeeper_/
 ├── images/
 │   └── overview.png
 ├── requirements.txt                 # Python dependencies
 ├── setup.py                         # Package installation
 └── src/
-    ├── logd/
+    ├── sightkeeper/
     │   ├── generate_llava2.py           # Main generation code
     │   └── utils/
-    │       ├── utils_guidance_dynamic.py # LOGD method implementation
+    │       ├── utils_guidance_dynamic.py # SightKeeper method implementation
     │       ├── utils_dataset.py
     │       ├── utils_model.py
     │       ├── llava_compat.py          # LLaVA compatibility utilities
     │       └── utils.py
     ├── scripts/
     │   ├── eval_baseline.sh             # Baseline evaluation
-    │   ├── eval_llava2.sh               # LOGD evaluation
+    │   ├── eval_llava2.sh               # SightKeeper evaluation
     │   └── create_guidance_images.py    # Create guidance images
     └── eval/
         ├── eval_chair.py                # CHAIR metric evaluation
@@ -114,7 +114,7 @@ Default values used in `src/scripts/eval_llava2.sh`:
 - `MIX_R`: Initial guidance weight (default: **0.7**)
   - Higher r increases guidance influence
 
-Note: `src/logd/generate_llava2.py` has different defaults (T0=40, K=0.1, R=0.5) for standalone use.
+Note: `src/SightKeeper/generate_llava2.py` has different defaults (T0=40, K=0.1, R=0.5) for standalone use.
 
 ## Code Description
 
