@@ -1,6 +1,6 @@
 # SightKeeper: Accurate Reduction of Late-Stage Object Hallucination in Large Vision-Language Models without Training
 
-This is a PyTorch implementation of **"SightKeeper**.
+This is a PyTorch implementation of **SightKeeper**.
 
 ![SightKeeper overview](images/overview.png)
 
